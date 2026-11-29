@@ -1,4 +1,6 @@
-## Hi there 👋
+- 👋 Hi, I’m @ignazhar, an Undergraduate at the University of Cambridge studying CS
+- 👀 I’m interested in cool tech
+- 📫 Reach me at iz238[at]cam.ac.uk
 
 <!--
 **ignazhar/ignazhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
