@@ -2,7 +2,7 @@
 - 👀 I’m interested in cool tech
 - 📫 Reach me at iz238[at]cam.ac.uk
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,rust,py,linux)]()
+[![My Skills](https://skillicons.dev/icons?i=cpp,rust,py,git,linux)]()
 
 <!--
 **ignazhar/ignazhar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
