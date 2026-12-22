@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Ihnat, an Undergraduate at the University of Cambridge studying CS
+- 👋 Hi, I’m Ihnat, a 2nd year CS student at the University of Cambridge
 - 👀 I’m interested in cool tech
 - 📫 Reach me at iz238[at]cam.ac.uk
 
